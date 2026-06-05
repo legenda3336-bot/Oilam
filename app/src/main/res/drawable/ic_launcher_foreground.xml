@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Shield Frame -->
+    <path
+        android:fillColor="#0EA5E9"
+        android:pathData="M54,18 L24,28 L24,54 C24,73 37,90 54,95 C71,90 84,73 84,54 L84,28 Z" />
+    <!-- Inner Shield Infill for visual weight -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M54,23 L28,32 L28,54 C28,70 39,85 54,89 C69,85 80,70 80,54 L80,32 Z" />
+    <!-- Center padlock / key silhouette representing device protection -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38 C50.7,38 48,40.7 48,44 L48,48 L46,48 C44.9,48 44,48.9 44,50 L44,66 C44,67.1 44.9,68 46,68 L62,68 C63.1,68 64,67.1 64,66 L64,50 C64,48.9 63.1,48.8 62,48.8 L60,48.8 L60,44 C60,40.7 57.3,38 54,38 Z M54,41 C55.7,41 57,42.3 57,44 L57,48 L51,48 L51,44 C51,42.3 52.3,41 54,41 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Family Guardian",
+  "description": "A comprehensive parental safety platform providing real-time location tracking, AI-powered safety insights, SOS emergency alerts, and secure family tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
